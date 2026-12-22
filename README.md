@@ -64,8 +64,3 @@
 | **TestPilot AI** | AI-powered test case generation using website exploration and LLMs. |
 | **NoParkPro** | Smart city parking violation forecasting using machine learning. |
 | **ConvoNest** | Real-time chat application built using the MERN stack and Socket.io. |
-
----
-![Profile Views](https://komarev.com/ghpvc/?username=arnavkumar2k5&color=58A6FF&style=flat-square&label=PROFILE+VIEWS)
-
-</div>
