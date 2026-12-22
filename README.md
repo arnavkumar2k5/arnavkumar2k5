@@ -66,33 +66,6 @@
 | **ConvoNest** | Real-time chat application built using the MERN stack and Socket.io. |
 
 ---
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=arnavkumar2k5&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=arnavkumar2k5&theme=tokyonight&hide_border=true" />
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnavkumar2k5&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🎵 Beyond the Code
-
-When I'm not debugging code, you'll probably find me beatboxing, singing or experimenting with music production.
-
-**Fun fact:** I enjoy creating beats as much as I enjoy creating applications!
-
-<div align="center">
-
-### 💬 Let's Connect and Build Something!
-
-*"First, solve the problem. Then, write the code."*
-
 ![Profile Views](https://komarev.com/ghpvc/?username=arnavkumar2k5&color=58A6FF&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
